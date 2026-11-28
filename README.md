@@ -2,6 +2,8 @@
 
 Independent, non-commercial LPG diagnostic project using an ESP32, L9637D K-Line transceiver, OLED display and a custom 3D-printed enclosure.
 
+**[Complete step-by-step build guide on Instructables](https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/)**
+
 [Watch the real vehicle demonstration on YouTube](https://www.youtube.com/watch?v=55X_1NelyTw).
 
 ## Downloads and documentation
