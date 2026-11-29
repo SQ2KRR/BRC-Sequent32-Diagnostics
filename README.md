@@ -12,11 +12,13 @@ Independent, non-commercial LPG diagnostic project using an ESP32, L9637D K-Line
 |---|---|
 | ESP32 firmware | [PlatformIO source v0.12.1](firmware/) |
 | Android application | [Download APK v0.7.3](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_3.apk) · [Installation and release notes](android/) |
+| Android development source | [v0.7.6 source snapshot and build prerequisites](android/source/) |
+| Research summary | [Technical notes and handover](research/) |
 | 3D-printable enclosure | [3MF model information](hardware/3d/) |
 | Hardware | [Wiring reference](hardware/WIRING.md) |
 | Changes | [Release history](CHANGELOG.md) |
 
-The Android APK is available for download. See the enclosure folder for the current status of the 3MF models.
+The existing v0.7.3 Android APK remains available for download. A newer v0.7.6 source snapshot is preserved separately; it is not a new public binary release. See the enclosure folder for the current status of the 3MF models.
 
 ## From HC-05 to ESP32
 

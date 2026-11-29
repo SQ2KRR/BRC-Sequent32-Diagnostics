@@ -1,0 +1,27 @@
+# Android development snapshot 0.7.6
+
+Independent Kotlin implementation and tests, archived for development continuity. See [technical notes](../../research/). This is source preservation, not a self-contained distributable application or an open-source license grant.
+
+## Structure
+
+- `mini/app/src/main/java/pl/brc/mini/`: Bluetooth, protocol, measurement model, UI, graphs, translations and fuel selector.
+- `mini/app/src/test/`: 11 test classes.
+- `mini/generuj_katalog_d08.py`, `mini/generuj_profile.py`: deterministic local profile generators.
+- Android SDK 35, JDK 17, Gradle 8.9. Minimum Android API 26, target API 34.
+
+## Building with authorized local data
+
+The generators require a lawfully held compatible historical input archive named `BRC_Android_32_1_1_0_540_RC1_Projekt.zip` placed alongside the `mini/` folder. It is NOT included in this public repository, nor are the generated `KatalogD08.kt` and `profile_odczyt.json`. Do not replace them with invented ECU definitions. Without those inputs this source snapshot is incomplete for compilation and runtime.
+
+From this directory, after supplying the authorized input:
+
+```sh
+python3 mini/generuj_katalog_d08.py .
+python3 mini/generuj_profile.py .
+cd mini
+gradle :app:testDebugUnitTest :app:assembleDebug :app:lintDebug
+```
+
+The development build 0.7.6 passed compilation, signature verification and automated tests before this archival copy. This public snapshot has not been rebuilt. Existing public APK is v0.7.3. No signing credentials or manufacturer binaries are provided.
+
+The application is independent and not affiliated with BRC. No license for public reuse has been selected by the author.

@@ -17,3 +17,9 @@ The author has demonstrated live monitoring in a real vehicle. Not all measureme
 Download the APK from the link above, install it on a compatible Android phone and grant Bluetooth permissions. Select BRC_KLINE_2026 after connecting the interface to the vehicle.
 
 The APK is an early development build. Redistribution rights for the diagnostic profile dataset should be verified separately. No signing keys or private research materials are distributed in this repository.
+
+## Development snapshot v0.7.6
+
+[Source, tests and build prerequisites](source/) · [Technical notes](../research/).
+
+The newer snapshot includes the round fuel selector, revised measurement-group plans for D07/D08, and an independently maintained Bluetooth session. It was compiled and unit-tested in development; the LPG level indicator and camera/background behavior still need hardware confirmation. No new APK is distributed in this update. The existing download remains v0.7.3.
