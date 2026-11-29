@@ -22,6 +22,6 @@ cd mini
 gradle :app:testDebugUnitTest :app:assembleDebug :app:lintDebug
 ```
 
-The development build 0.7.6 passed compilation, signature verification and automated tests before this archival copy. This public snapshot has not been rebuilt. Existing public APK is v0.7.3. No signing credentials or manufacturer binaries are provided.
+The development build 0.7.6 passed compilation, signature verification and automated tests before this archival copy. This public snapshot has not been rebuilt. The public APK is now [v0.7.6](../BRC_Mini_0_7_6.apk); the older v0.7.3 is retained. No signing credentials or manufacturer binaries are provided.
 
 The application is independent and not affiliated with BRC. No license for public reuse has been selected by the author.

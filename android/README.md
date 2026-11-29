@@ -1,25 +1,27 @@
-# BRC Android 32 – v0.7.3
+# BRC Android 32 – v0.7.6
 
-Experimental mobile diagnostic application for the ESP32 BRC K-Line interface.
+Independent mobile diagnostic application for the ESP32 BRC K-Line interface.
 
-**[Download BRC Android 32 v0.7.3 (APK)](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_3.apk)**
+**[Download BRC Android 32 v0.7.6 (APK)](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_6.apk)**
 
-File: `BRC_Mini_0_7_3.apk` (971,717 bytes).
+File: `BRC_Mini_0_7_6.apk` (981,605 bytes).
 
-- Version: 0.7.3 (version code 14).
+- Version: 0.7.6 (version code 17).
 - Minimum Android: 8.0 (API 26).
 - Target SDK: 34.
-- Debug build, not a production-hardened release.
-- Declared Bluetooth permissions; no INTERNET permission in the inspected manifest.
+- Debug-signed development build.
+- No INTERNET permission; Bluetooth, foreground-service and wake-lock permissions.
+- Round fuel selector, revised LPG indicator acquisition and background Bluetooth session with bounded reconnect.
+- Compilation, unit tests and signature checks passed. The new LPG indicator and camera/background changes still require hardware confirmation.
 
-The author has demonstrated live monitoring in a real vehicle. Not all measurements, ECU models and calibration functions have been validated.
+SHA-256: `2b1bce87a724e5fc0e1c3841d6c2c2f2f9092b292b896d7f49843ef4de392bbc`
 
-Download the APK from the link above, install it on a compatible Android phone and grant Bluetooth permissions. Select BRC_KLINE_2026 after connecting the interface to the vehicle.
+Download the APK, install it on a compatible Android phone and grant Bluetooth permissions. Select the paired BRC_KLINE_2026 adapter (or your existing compatible adapter). This version uses a separate application identifier and may install alongside older versions.
 
-The APK is an early development build. Redistribution rights for the diagnostic profile dataset should be verified separately. No signing keys or private research materials are distributed in this repository.
+The author has demonstrated live monitoring and fuel-request switching on real equipment with earlier builds. Not all ECU models and measurements are validated. Do not operate diagnostic software while driving.
 
-## Development snapshot v0.7.6
+[Previous version 0.7.3 (APK)](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_3.apk)
 
 [Source, tests and build prerequisites](source/) · [Technical notes](../research/).
 
-The newer snapshot includes the round fuel selector, revised measurement-group plans for D07/D08, and an independently maintained Bluetooth session. It was compiled and unit-tested in development; the LPG level indicator and camera/background behavior still need hardware confirmation. No new APK is distributed in this update. The existing download remains v0.7.3.
+Independent project, not affiliated with BRC. Redistribution rights for the embedded diagnostic profile dataset have not been independently verified. No original manufacturer APKs, signing keys or private research archives are distributed here.

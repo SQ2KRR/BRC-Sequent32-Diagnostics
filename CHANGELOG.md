@@ -15,3 +15,9 @@
 - Added public research summary and handover instructions, including test status and remaining issues.
 - Excluded manufacturer applications, complete diagnostic databases and private research archives. The generated profile data is not included.
 - Existing v0.7.3 APK and ESP32 v0.12.1 remain unchanged. No new public binary or license was created.
+
+## 2026-11-29 — Android APK v0.7.6
+
+- Added the verified development APK v0.7.6 from the completed build, without rebuilding or changing its contents.
+- Updated the main download link; retained v0.7.3 and ESP32 v0.12.1.
+- Hardware confirmation of the new LPG indicator and background communication remains pending.
