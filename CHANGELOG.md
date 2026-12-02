@@ -1,5 +1,13 @@
 # Historia zmian / Release history
 
+## 2026-12-02 — BRC Android 32 v1.0.0 Final Edition
+
+- Published the final signed Android APK and SHA-256 checksum in [GitHub Releases](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest).
+- Verified published APK digest against the received production-signed file; version 1.0.0 (33).
+- Unit tests and Android Lint passed during the build. No new physical ECU test is claimed.
+- Added final-release links and documented experimental ECU-changing functions and monitoring-only recommendation.
+- The original monitoring goal is achieved; no further development or support is currently planned. Earlier development APKs remain archived.
+
 ## 2026-11-28 — Initial public documentation and ESP32 source
 
 - Added firmware v0.12.1 with Bluetooth Classic, K-Line initialization and SH1106 OLED.
