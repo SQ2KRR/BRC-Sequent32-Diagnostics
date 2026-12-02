@@ -8,19 +8,23 @@ Independent, non-commercial LPG diagnostic project using an ESP32, L9637D K-Line
 
 ## Downloads and documentation
 
-**[Download BRC Android 32 v0.7.6 — APK](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_6.apk)**
+**[Download BRC Android 32 v1.0.0 — Final Edition (APK)](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest/download/BRC_Android_32.apk)**
+
+[Latest release, installation notes and SHA-256 checksum](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest)
 
 | Component | Version / availability |
 |---|---|
 | ESP32 firmware | [PlatformIO source v0.12.1](firmware/) |
-| Android application | [Download APK v0.7.6](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_6.apk) · [Installation and release notes](android/) |
+| Android application | [Download final APK v1.0.0](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest/download/BRC_Android_32.apk) · [Installation and release notes](android/) |
 | Android development source | [v0.7.6 source snapshot and build prerequisites](android/source/) |
 | Research summary | [Technical notes and handover](research/) |
 | 3D-printable enclosure | [3MF model information](hardware/3d/) |
 | Hardware | [Wiring reference](hardware/WIRING.md) |
 | Changes | [Release history](CHANGELOG.md) |
 
-The latest downloadable Android APK is v0.7.6. The previous v0.7.3 APK remains available in the [Android archive](android/). The LPG level indicator and background communication changes still need hardware confirmation. See the enclosure folder for the current status of the 3MF models.
+Version 1.0.0 is the final release of this independent hobby project. The original goal — monitoring the LPG system on a smartphone without carrying a laptop — has been achieved. No further development or support is currently planned. Earlier development APKs v0.7.6 and v0.7.3 remain in the [Android archive](android/). See the enclosure folder for the current status of the 3MF models.
+
+**Important:** ECU adjustment, calibration, map editing and other ECU-changing functions are experimental. Writing settings and their persistence have not been verified on hardware. Use the app for monitoring only unless the relevant functions have been independently validated by a qualified LPG specialist in controlled conditions. Not all functions and ECU variants have been tested. Do not operate the app while driving. Use at your own risk; provided as is, without warranty to the extent permitted by applicable law.
 
 ## From HC-05 to ESP32
 
