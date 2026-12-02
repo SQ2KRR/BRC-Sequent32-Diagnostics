@@ -1,8 +1,41 @@
-# BRC Android 32 – v0.7.6
+# BRC Android 32 — v1.0.0 Final Edition
+
+Independent mobile diagnostic application for the ESP32 BRC Sequent 32 Bluetooth Classic / K-Line interface.
+
+**[Download BRC Android 32 v1.0.0 (APK)](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest/download/BRC_Android_32.apk)**
+
+[Latest release and checksum](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest)
+
+- File: `BRC_Android_32.apk` (1,021,507 bytes).
+- Version: 1.0.0 (version code 33).
+- Minimum Android: 8.0 (API 26); target SDK 34.
+- Signed with the project's own RSA 3072-bit release certificate.
+- No INTERNET permission, account or telemetry service.
+- Live monitoring, configurable dashboard, graphs, CSV export and ECU diagnostics; Polish, English, German, Italian, Russian and Turkish interface.
+- Automated unit tests and Android Lint passed. This does not establish hardware validation of every function.
+- Graphical interface, icons and visual elements independently designed for this project.
+
+SHA-256: `e1fc569d6cc22787302376bc3846d3adfc7205208930cf40a57da637ad043b2f`
+
+## Installation
+
+Pair the compatible ESP32 adapter in Android Bluetooth settings, install the APK, grant the required Bluetooth permissions and select the paired adapter. If an earlier build uses a different signing certificate with the same application ID, back up your data and uninstall it before installing this version. Uninstalling may remove local settings and recordings.
+
+## Final project status and limitations
+
+The original goal of monitoring the LPG installation on a smartphone without a laptop has been achieved. This is the final hobby release; no further development or support is currently planned.
+
+**Use for monitoring only unless the relevant functions have been independently validated by a qualified LPG specialist in controlled conditions.** Adjustment, calibration, map editing and other ECU-changing functions are experimental. Writing settings and their persistence have not been verified on hardware. Not all ECU hardware/firmware combinations and functions have been tested. Do not operate while driving. Provided as is, without warranty to the extent permitted by applicable law; use at your own risk. Not a substitute for professional LPG service.
+
+## Historical development builds
+
+The following files are retained for historical reference and are not the current release.
+
+### v0.7.6
 
 Independent mobile diagnostic application for the ESP32 BRC K-Line interface.
 
-**[Download BRC Android 32 v0.7.6 (APK)](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_6.apk)**
+[Archived v0.7.6 APK](https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/android/BRC_Mini_0_7_6.apk)
 
 File: `BRC_Mini_0_7_6.apk` (981,605 bytes).
 
