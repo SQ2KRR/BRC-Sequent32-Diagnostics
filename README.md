@@ -1,7 +1,7 @@
 # BRC Sequent 32 — DIY Bluetooth Diagnostics
 
 <p align="center">
-  <img src="media/baner.svg" alt="BRC Android 32 — Final Edition 1.0.0, independent LPG diagnostics" width="100%">
+  <img src="media/baner-ilustracyjny.jpg" alt="BRC Android 32 — Final Edition 1.0.0, independent LPG diagnostics" width="100%">
 </p>
 
 <p align="center">
@@ -40,6 +40,16 @@ The original goal has been achieved. **Version 1.0.0 is the final application re
 
 Hardware communication and monitoring were demonstrated during development. The final signed APK matches the published digest; automated unit tests and Android Lint passed. Installation of this exact signed APK on a physical phone has not been separately documented. The banner is an illustration, not a test record.
 
+### Application in use
+
+<p align="center">
+  <img src="media/kokpit-d07.jpg" alt="Dashboard with engine speed, pressure and temperature during LPG operation" width="30%">
+  <img src="media/wykresy-wtrysku-d07.jpg" alt="Time-series graphs of petrol and LPG injection times" width="30%">
+  <img src="media/parametry-d07.jpg" alt="Parameter list with coolant temperature, RPM and raw data" width="30%">
+</p>
+
+<p align="center"><em>Actual development screenshots supplied by the author — dashboard, graphs and parameters. ECU identifiers are masked. The exact APK build in these screenshots is not established.</em></p>
+
 ## Downloads and documentation
 
 | Component | Version / availability |
@@ -60,6 +70,17 @@ The ESP32 firmware and Android application are independently versioned. The publ
 <p align="center"><img src="media/communication.svg" alt="Android to ESP32 via Bluetooth Classic SPP; UART to L9637D K-Line transceiver and ECU" width="100%"></p>
 
 The earlier two-transistor wired interface, built approximately ten years ago, used an LED in the collector circuit to visualize data activity. Conventional HC-05 serial bridges did not work with BRC during the author's attempts. Investigating the initialization sequence led to firmware-controlled UART BREAK generation on the ESP32. The OLED display continues the original idea of visualizing communication.
+
+### The physical prototype
+
+<p align="center">
+  <img src="media/interfejs-w-pojezdzie.jpg" alt="Real ESP32 diagnostic adapter in the engine bay, in a printed enclosure" width="29%">
+  <img src="media/oled-ruch-danych.jpg" alt="Actual OLED data activity display in the printed enclosure" width="29%">
+</p>
+
+<p align="center"><em>Photographs of the working prototype during development. Portable diagnostic interface, not a permanent under-bonnet installation.</em></p>
+
+[More photographs and image notes](media/README.md)
 
 ### Quick start
 

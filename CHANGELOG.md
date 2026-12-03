@@ -3,6 +3,7 @@
 ## 2026-12-03 — Public documentation and visual layout
 
 - Reorganized the public README, added independent project illustrations and a bilingual summary.
+- Added a generated illustrative cover, three anonymized application screenshots and three real hardware photographs; documented the distinction between illustration and development evidence.
 - Clarified final APK versus historical source snapshot and research status.
 - Documentation only; APK, firmware, release tag and physical test status unchanged.
 
