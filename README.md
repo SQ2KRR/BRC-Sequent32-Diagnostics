@@ -1,43 +1,101 @@
-# BRC Sequent 32 – DIY Bluetooth Diagnostics
+# BRC Sequent 32 — DIY Bluetooth Diagnostics
 
-Independent, non-commercial LPG diagnostic project using an ESP32, L9637D K-Line transceiver, OLED display and a custom 3D-printed enclosure.
+<p align="center">
+  <img src="media/baner.svg" alt="BRC Android 32 — Final Edition 1.0.0, independent LPG diagnostics" width="100%">
+</p>
 
-**[Complete step-by-step build guide on Instructables](https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/)**
+<p align="center">
+  <strong>Final Edition · v1.0.0 · Android 8.0+ · ESP32 · Bluetooth Classic · K-Line</strong>
+</p>
 
-[Watch the real vehicle demonstration on YouTube](https://www.youtube.com/watch?v=55X_1NelyTw).
+<p align="center">
+  <a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/download/v1.0.0/BRC_Android_32.apk"><strong>⬇ Download APK v1.0.0</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/tag/v1.0.0">Release &amp; checksum</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/">Build guide</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/watch?v=55X_1NelyTw">Vehicle demonstration</a>
+</p>
+
+## A smartphone instead of a laptop
+
+I started this independent, non-commercial hobby project because I wanted to monitor my BRC LPG installation on a smartphone without carrying a laptop. The project combines an Android diagnostic application with a custom ESP32 Bluetooth Classic / K-Line interface, an L9637D transceiver, a small OLED display and a 3D-printed enclosure.
+
+The original goal has been achieved. **Version 1.0.0 is the final application release (2 December 2026). No further development or support is currently planned.**
+
+> [!IMPORTANT]
+> Use the application for **monitoring only** unless the relevant functions have been independently validated by a qualified LPG specialist in controlled conditions. ECU adjustment, calibration, map editing and other ECU-changing functions are experimental. Writing settings and their persistence have not been verified on hardware. Not all functions and ECU variants have been tested. Do not operate the app while driving.
+
+## Android application
+
+| Feature | Description |
+|---|---|
+| Dashboard | Configurable view of engine speed, pressure, temperatures and injection times, where supported by the ECU profile. |
+| Parameters & graphs | Diagnostic values and time-series plots. Displayed values depend on the ECU and available sensors. |
+| Fuel indication | Petrol/LPG status and level indication where supported. |
+| Diagnostics & logs | ECU diagnostics and CSV export; additional functions are experimental. |
+| Languages | Polish, English, German, Italian, Russian and Turkish. |
+| Privacy | Local Bluetooth connection; no INTERNET permission, account or telemetry service. |
+
+Hardware communication and monitoring were demonstrated during development. The final signed APK matches the published digest; automated unit tests and Android Lint passed. Installation of this exact signed APK on a physical phone has not been separately documented. The banner is an illustration, not a test record.
 
 ## Downloads and documentation
 
-**[Download BRC Android 32 v1.0.0 — Final Edition (APK)](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest/download/BRC_Android_32.apk)**
-
-[Latest release, installation notes and SHA-256 checksum](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest)
-
 | Component | Version / availability |
 |---|---|
+| Android APK | [**v1.0.0 Final Edition**](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/download/v1.0.0/BRC_Android_32.apk) · [Installation notes](android/) |
+| Release information | [Version, checksum and signed APK](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/tag/v1.0.0) |
 | ESP32 firmware | [PlatformIO source v0.12.1](firmware/) |
-| Android application | [Download final APK v1.0.0](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest/download/BRC_Android_32.apk) · [Installation and release notes](android/) |
-| Android development source | [v0.7.6 source snapshot and build prerequisites](android/source/) |
-| Research summary | [Technical notes and handover](research/) |
-| 3D-printable enclosure | [3MF model information](hardware/3d/) |
-| Hardware | [Wiring reference](hardware/WIRING.md) |
-| Changes | [Release history](CHANGELOG.md) |
+| Wiring | [Electrical reference](hardware/WIRING.md) |
+| Enclosure | [3MF model information](hardware/3d/) — binary models not yet uploaded |
+| Android source | [Historical v0.7.6 snapshot and build prerequisites](android/source/) |
+| Research | [Technical findings and limitations](research/) |
+| History | [Release history](CHANGELOG.md) |
 
-Version 1.0.0 is the final release of this independent hobby project. The original goal — monitoring the LPG system on a smartphone without carrying a laptop — has been achieved. No further development or support is currently planned. Earlier development APKs v0.7.6 and v0.7.3 remain in the [Android archive](android/). See the enclosure folder for the current status of the 3MF models.
+The ESP32 firmware and Android application are independently versioned. The public Android source is an **archival v0.7.6 snapshot, not the complete source of the final v1.0.0 APK**. Earlier APKs v0.7.6 and v0.7.3 remain in the [Android archive](android/).
 
-**Important:** ECU adjustment, calibration, map editing and other ECU-changing functions are experimental. Writing settings and their persistence have not been verified on hardware. Use the app for monitoring only unless the relevant functions have been independently validated by a qualified LPG specialist in controlled conditions. Not all functions and ECU variants have been tested. Do not operate the app while driving. Use at your own risk; provided as is, without warranty to the extent permitted by applicable law.
+## Hardware
 
-## From HC-05 to ESP32
+<p align="center"><img src="media/communication.svg" alt="Android to ESP32 via Bluetooth Classic SPP; UART to L9637D K-Line transceiver and ECU" width="100%"></p>
 
-The author's earlier two-transistor wired interface, built approximately ten years ago, used an LED in the collector circuit to visualize data activity. Attempts to use conventional HC-05 Bluetooth serial bridges with BRC were unsuccessful. Investigating the initialization sequence led to firmware-controlled UART BREAK generation on the ESP32. The new OLED display continues the original idea of visualizing communication.
+The earlier two-transistor wired interface, built approximately ten years ago, used an LED in the collector circuit to visualize data activity. Conventional HC-05 serial bridges did not work with BRC during the author's attempts. Investigating the initialization sequence led to firmware-controlled UART BREAK generation on the ESP32. The OLED display continues the original idea of visualizing communication.
 
-## Quick start
+### Quick start
 
-Use an original ESP32 with Bluetooth Classic SPP support. Open the `firmware/` folder in VS Code with PlatformIO, build and upload via USB with automotive power disconnected. The Bluetooth name is `BRC_KLINE_2026`. UART2 uses GPIO16 (RX), GPIO17 (TX), 19200 bit/s, 8N1. The reference firmware uses a nominal 25 ms BREAK and 25 ms pause. The SH1106 OLED uses GPIO21 (SDA) and GPIO22 (SCL).
+1. Use an original ESP32 with Bluetooth Classic SPP support, an L9637D K-Line transceiver and appropriate power protection.
+2. Open the `firmware/` folder in VS Code with PlatformIO. Build and upload via USB with automotive power disconnected.
+3. Verify connector numbering, polarity and converter output before attaching automotive power.
+4. Pair `BRC_KLINE_2026` in Android Bluetooth settings, install the APK, grant Bluetooth permissions and select the paired adapter.
+5. Begin with monitoring on a stationary vehicle or protected bench.
 
-The author has demonstrated communication with BRC Sequent 32 using the original BRC Calibration Tool on Windows and an independent Android application. Other ECU models and all calibration functions have not been validated. The original BRC software is not distributed here.
+| Reference firmware parameter | Value |
+|---|---|
+| UART2 RX / TX | GPIO16 / GPIO17 |
+| Serial format | 19200 bit/s, 8N1 |
+| Initialization | Nominal 25 ms BREAK / 25 ms pause |
+| SH1106 OLED I²C | GPIO21 SDA / GPIO22 SCL |
 
-## Hardware and limitations
+The author has demonstrated communication with BRC Sequent 32 using the original BRC Calibration Tool on Windows and the independent Android application. Other ECU models and all calibration functions have not been validated.
 
-Verify connector numbering and polarity. Set the converter output to 5 V before connecting the ESP32. Never apply 12 V directly to the ESP32. The MINI-360 is not a complete automotive-grade power supply; appropriate fuse, reverse-polarity and transient protection are needed for permanent installations. This is a portable prototype, not an automotive-certified device. Use initial tests for monitoring, not calibration changes, and do not operate diagnostic software while driving.
+**[Complete illustrated build guide on Instructables](https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/)** · **[Watch the real vehicle demonstration](https://www.youtube.com/watch?v=55X_1NelyTw)**
 
-This is an independent project, not affiliated with or endorsed by BRC. No official BRC software, firmware images, or license files are provided. No open-source license has been selected yet.
+## Safety and independence
+
+- Set the converter output to 5 V before connecting the ESP32. Never apply 12 V directly to the ESP32.
+- The MINI-360 is not a complete automotive-grade power supply. Appropriate fuse, reverse-polarity and transient protection are needed for permanent installations. The adapter is a portable prototype, not an automotive-certified device.
+- Not a substitute for professional LPG service. Do not operate diagnostic software while driving.
+- Provided as is, without warranty to the extent permitted by applicable law. Use at your own risk.
+- Independent project, not affiliated with or endorsed by BRC. The name describes compatibility. No official BRC software, firmware images or license files are provided. No open-source license has been selected; redistribution rights for embedded diagnostic data have not been independently verified.
+
+## Po polsku
+
+BRC Android 32 jest niezależnym projektem hobbystycznym, który umożliwia podgląd parametrów instalacji LPG BRC Sequent 32 na telefonie przez interfejs ESP32 Bluetooth Classic / K-Line. Wersja 1.0.0 kończy projekt. Aplikacja działa lokalnie i nie wymaga konta.
+
+**[Pobierz APK 1.0.0](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/download/v1.0.0/BRC_Android_32.apk)** · [Instrukcja budowy](https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/)
+
+Zalecane zastosowanie: podgląd parametrów. Regulacja, zapis nastaw i pozostałe czynne funkcje są eksperymentalne i nie zostały w pełni zweryfikowane. Nie obsługuj aplikacji podczas jazdy. Korzystasz na własną odpowiedzialność.
+
+---
+
+*Independent hobby project · final application release 1.0.0*

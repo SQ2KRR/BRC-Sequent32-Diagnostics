@@ -2,6 +2,8 @@
 
 Independent interoperability project for BRC Sequent 32 and an ESP32 Bluetooth Classic SPP to K-Line interface. Development baseline: Android 0.7.6, public firmware 0.12.1. The internal research index reached revision 65 (385 findings, including 148 mobile-app findings). This is a selected public summary, not the full private research archive.
 
+The final Android release, v1.0.0, was published on 2 December 2026. This document is a historical research snapshot; unresolved issues are not an active development roadmap. Earlier observations do not constitute validation of every function in the final APK.
+
 ## Confirmed and unresolved
 
 | Area | Evidence and status |
@@ -23,7 +25,7 @@ Independent interoperability project for BRC Sequent 32 and an ESP32 Bluetooth C
 
 Comparative static analysis identified session handling, dynamic measurement groups, conversion models, fuel request versus actual fuel status, indicator masks, and diagnostic response handling. Manufacturer software, extracted libraries, full database, raw vehicle identification traces and private research notes are deliberately not distributed here.
 
-## Priorities for continuation
+## Historical research topics and remaining limitations
 
 1. Preserve working D07/D08 communication and verify latest build on both ECUs.
 2. Capture anonymized TX/RX and compare indicator mask readings with the physical selector at each level, including reserve. Distinguish missing/stale data from empty tank.

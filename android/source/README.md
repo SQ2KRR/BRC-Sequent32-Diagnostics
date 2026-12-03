@@ -22,6 +22,6 @@ cd mini
 gradle :app:testDebugUnitTest :app:assembleDebug :app:lintDebug
 ```
 
-The development build 0.7.6 passed compilation, signature verification and automated tests before this archival copy. This public snapshot has not been rebuilt. The public APK is now [v0.7.6](../BRC_Mini_0_7_6.apk); the older v0.7.3 is retained. No signing credentials or manufacturer binaries are provided.
+The development build 0.7.6 passed compilation, signature verification and automated tests before this archival copy. This public snapshot has not been rebuilt. The current and final public APK is [v1.0.0](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/tag/v1.0.0). This source snapshot does not correspond to the final APK. The [v0.7.6 development APK](../BRC_Mini_0_7_6.apk) and older v0.7.3 are retained for historical reference. No signing credentials or manufacturer binaries are provided.
 
 The application is independent and not affiliated with BRC. No license for public reuse has been selected by the author.

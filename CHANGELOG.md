@@ -1,5 +1,11 @@
 # Historia zmian / Release history
 
+## 2026-12-03 — Public documentation and visual layout
+
+- Reorganized the public README, added independent project illustrations and a bilingual summary.
+- Clarified final APK versus historical source snapshot and research status.
+- Documentation only; APK, firmware, release tag and physical test status unchanged.
+
 ## 2026-12-02 — BRC Android 32 v1.0.0 Final Edition
 
 - Published the final signed Android APK and SHA-256 checksum in [GitHub Releases](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/latest).

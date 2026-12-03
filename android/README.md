@@ -12,7 +12,7 @@ Independent mobile diagnostic application for the ESP32 BRC Sequent 32 Bluetooth
 - Signed with the project's own RSA 3072-bit release certificate.
 - No INTERNET permission, account or telemetry service.
 - Live monitoring, configurable dashboard, graphs, CSV export and ECU diagnostics; Polish, English, German, Italian, Russian and Turkish interface.
-- Automated unit tests and Android Lint passed. This does not establish hardware validation of every function.
+- Automated unit tests and Android Lint passed. This does not establish hardware validation of every function. The published digest matches the production-signed file; installation of this exact signed APK on a physical phone has not been separately documented.
 - Graphical interface, icons and visual elements independently designed for this project.
 
 SHA-256: `e1fc569d6cc22787302376bc3846d3adfc7205208930cf40a57da637ad043b2f`
