@@ -1,10 +1,6 @@
 # BRC Sequent 32 — DIY Bluetooth Diagnostics
 
 <p align="center">
-  <img src="media/baner-ilustracyjny.jpg" alt="BRC Android 32 — Final Edition 1.0.0, independent LPG diagnostics" width="100%">
-</p>
-
-<p align="center">
   <strong>Final Edition · v1.0.0 · Android 8.0+ · ESP32 · Bluetooth Classic · K-Line</strong>
 </p>
 
@@ -17,6 +13,18 @@
   &nbsp;·&nbsp;
   <a href="https://www.youtube.com/watch?v=55X_1NelyTw">Vehicle demonstration</a>
 </p>
+
+## The real interface and Android application
+
+<p align="center">
+  <a href="media/interfejs-w-pojezdzie.jpg"><img src="media/interfejs-w-pojezdzie.jpg" height="280" alt="Real ESP32 interface connected during vehicle testing"></a>
+  <a href="media/oled-ruch-danych.jpg"><img src="media/oled-ruch-danych.jpg" height="280" alt="Real OLED traffic display in the printed enclosure"></a>
+  <a href="media/kokpit-d07.jpg"><img src="media/kokpit-d07.jpg" height="280" alt="Actual Android dashboard during development"></a>
+</p>
+
+<p align="center"><em>Author's actual prototype photographs and a development screenshot. Click to enlarge. Exact APK build not established. Portable adapter, not a permanent under-bonnet installation.</em></p>
+
+[More photographs and image notes](media/README.md)
 
 ## A smartphone instead of a laptop
 
@@ -38,7 +46,7 @@ The original goal has been achieved. **Version 1.0.0 is the final application re
 | Languages | Polish, English, German, Italian, Russian and Turkish. |
 | Privacy | Local Bluetooth connection; no INTERNET permission, account or telemetry service. |
 
-Hardware communication and monitoring were demonstrated during development. The final signed APK matches the published digest; automated unit tests and Android Lint passed. Installation of this exact signed APK on a physical phone has not been separately documented. The banner is an illustration, not a test record.
+Hardware communication and monitoring were demonstrated during development. The final signed APK matches the published digest; automated unit tests and Android Lint passed. Installation of this exact signed APK on a physical phone has not been separately documented. The photographs and screenshots document development, not testing of the exact final APK.
 
 ### Application in use
 
@@ -71,16 +79,6 @@ The ESP32 firmware and Android application are independently versioned. The publ
 
 The earlier two-transistor wired interface, built approximately ten years ago, used an LED in the collector circuit to visualize data activity. Conventional HC-05 serial bridges did not work with BRC during the author's attempts. Investigating the initialization sequence led to firmware-controlled UART BREAK generation on the ESP32. The OLED display continues the original idea of visualizing communication.
 
-### The physical prototype
-
-<p align="center">
-  <img src="media/interfejs-w-pojezdzie.jpg" alt="Real ESP32 diagnostic adapter in the engine bay, in a printed enclosure" width="29%">
-  <img src="media/oled-ruch-danych.jpg" alt="Actual OLED data activity display in the printed enclosure" width="29%">
-</p>
-
-<p align="center"><em>Photographs of the working prototype during development. Portable diagnostic interface, not a permanent under-bonnet installation.</em></p>
-
-[More photographs and image notes](media/README.md)
 
 ### Quick start
 
