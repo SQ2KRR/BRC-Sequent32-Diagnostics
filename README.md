@@ -105,7 +105,7 @@ The author has demonstrated communication with BRC Sequent 32 using the original
 - The MINI-360 is not a complete automotive-grade power supply. Appropriate fuse, reverse-polarity and transient protection are needed for permanent installations. The adapter is a portable prototype, not an automotive-certified device.
 - Not a substitute for professional LPG service. Do not operate diagnostic software while driving.
 - Provided as is, without warranty to the extent permitted by applicable law. Use at your own risk.
-- Independent project, not affiliated with or endorsed by BRC. The name describes compatibility. No official BRC software, firmware images or license files are provided. No open-source license has been selected; redistribution rights for embedded diagnostic data have not been independently verified.
+- Independent project, not affiliated with or endorsed by BRC. The name describes compatibility. No official BRC software, firmware images or license files are provided. Original source code and documentation are MIT-licensed; redistribution rights for embedded diagnostic data have not been independently verified. See [licence scope](LICENSE_SCOPE.md).
 
 ## Po polsku
 
@@ -118,3 +118,7 @@ Zalecane zastosowanie: podgląd parametrów. Regulacja, zapis nastaw i pozostał
 ---
 
 *Independent hobby project · final application release 1.0.0*
+
+## Licencja / License
+
+[MIT](LICENSE) wyłącznie dla własnego kodu i dokumentacji. [Zakres i wyłączenia / Scope and exclusions](LICENSE_SCOPE.md).
