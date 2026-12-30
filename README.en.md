@@ -37,12 +37,20 @@ An original Android application with a custom ESP32 Bluetooth and K-Line interfa
 2. Pair `BRC_KLINE_2026` in the phone's Bluetooth settings.
 3. Install the APK, grant Bluetooth permissions and select the interface.
 
+## First steps
+
+1. Start the app with the car stationary and the ignition on.
+2. Connect to the interface. The OLED screen shows the data traffic.
+3. Open the dashboard and check that the temperature and voltage look plausible.
+4. Turn on CSV logging if you want to compare running on petrol and on LPG.
+
 ## Before you use it
 
 - **Use the app for monitoring.** Adjustment, calibration and writing settings are experimental and have not been verified on hardware.
 - Set the converter to 5 V before connecting the ESP32. Never apply 12 V to the ESP32.
 - Do not operate the app while driving. It does not replace professional LPG service.
 - The project is complete and no longer developed. The app source in this repository is version 0.7.6.
+- The 3MF enclosure files are not in the repository yet.
 
 ## Documentation
 

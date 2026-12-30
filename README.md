@@ -37,12 +37,20 @@ Autorska aplikacja na Androida i własny interfejs ESP32 Bluetooth z torem K-Lin
 2. Sparuj `BRC_KLINE_2026` w ustawieniach Bluetooth telefonu.
 3. Zainstaluj plik APK, nadaj uprawnienia Bluetooth i wybierz interfejs.
 
+## Pierwsze kroki
+
+1. Uruchom aplikację przy stojącym samochodzie, z włączonym zapłonem.
+2. Połącz się z interfejsem. Ekran OLED pokaże ruch danych.
+3. Otwórz kokpit i sprawdź, czy temperatura i napięcie mają sens.
+4. Włącz zapis do CSV, jeśli chcesz porównać pracę na benzynie i na gazie.
+
 ## Zanim użyjesz
 
 - **Używaj aplikacji do podglądu parametrów.** Regulacja, kalibracja i zapis nastaw są eksperymentalne i niesprawdzone na sprzęcie.
 - Przed podłączeniem ESP32 ustaw przetwornicę na 5 V. Nie podawaj 12 V na ESP32.
 - Nie obsługuj aplikacji podczas jazdy. Nie zastępuje ona serwisu LPG.
 - Projekt jest zakończony i nie jest dalej rozwijany. Źródła aplikacji w repozytorium to wersja 0.7.6.
+- Plików 3MF obudowy jeszcze nie ma w repozytorium.
 
 ## Dokumentacja
 
