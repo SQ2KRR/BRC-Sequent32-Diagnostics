@@ -32,6 +32,6 @@ Comparative static analysis identified session handling, dynamic measurement gro
 3. Verify camera switching, screen off, explicit task close and reconnection. Inspect Android lifecycle and transport logs before further changes.
 4. Verify real fuel-state transitions and prevent duplicate or stale commands. Keep ordinary UI compact; technical details belong in diagnostic reports.
 5. Keep all operation offline. Document static analysis, simulation and physical test results separately. Do not invent scales or add unverified calibration writes.
-6. Use authorized local profile inputs; never publish credentials, proprietary application files or private recordings. MIT covers only the author's original software and documentation; rights to redistribute the full dataset have not been established. See [licence scope](../LICENSE_SCOPE.md).
+6. Use authorized local profile inputs; never publish credentials, proprietary application files or private recordings.
 
 For another AI: begin with this document, the [source snapshot](../android/source/) and [hardware documentation](../hardware/). Read the code and test classes before modifying it. Preserve existing behavior and report actual test results. The complete research archive is not part of this public repository.

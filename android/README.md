@@ -57,4 +57,4 @@ The author has demonstrated live monitoring and fuel-request switching on real e
 
 [Source, tests and build prerequisites](source/) · [Technical notes](../research/).
 
-Independent project, not affiliated with BRC. Redistribution rights for the embedded diagnostic profile dataset have not been independently verified. No original manufacturer APKs, signing keys or private research archives are distributed here.
+Independent project, not affiliated with BRC. No original manufacturer APKs, signing keys or private research archives are distributed here.
