@@ -50,13 +50,13 @@ Autorska aplikacja na Androida i własny interfejs ESP32 Bluetooth z torem K-Lin
 - Przed podłączeniem ESP32 ustaw przetwornicę na 5 V. Nie podawaj 12 V na ESP32.
 - Nie obsługuj aplikacji podczas jazdy. Nie zastępuje ona serwisu LPG.
 - Projekt jest zakończony i nie jest dalej rozwijany. Źródła aplikacji w repozytorium to wersja 0.7.6.
-- Plików 3MF obudowy jeszcze nie ma w repozytorium.
 
 ## Dokumentacja
 
 - [Aplikacja Android](android/README.md)
 - [Firmware ESP32 0.12.1 (po angielsku)](firmware/README.md)
 - [Schemat połączeń](hardware/WIRING.md)
+- [Obudowa — 3MF i FreeCAD](hardware/3d/README.md)
 - [Instrukcja budowy (po angielsku)](https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/)
 - [Film z próby w samochodzie](https://www.youtube.com/watch?v=55X_1NelyTw)
 - [Historia zmian](CHANGELOG.md)

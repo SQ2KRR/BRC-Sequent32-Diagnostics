@@ -68,7 +68,7 @@ Hardware communication and monitoring were demonstrated during development. The 
 | Release information | [Version, checksum and signed APK](https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/tag/v1.0.0) |
 | ESP32 firmware | [PlatformIO source v0.12.1](../firmware/) |
 | Wiring | [Electrical reference](../hardware/WIRING.md) |
-| Enclosure | [3MF model information](../hardware/3d/) — binary models not yet uploaded |
+| Enclosure | [3MF and FreeCAD body and cover](../hardware/3d/) |
 | Android source | [Historical v0.7.6 snapshot and build prerequisites](../android/source/) |
 | Research | [Technical findings and limitations](../research/) |
 | History | [Release history](../CHANGELOG.md) |

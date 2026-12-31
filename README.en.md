@@ -50,13 +50,13 @@ An original Android application with a custom ESP32 Bluetooth and K-Line interfa
 - Set the converter to 5 V before connecting the ESP32. Never apply 12 V to the ESP32.
 - Do not operate the app while driving. It does not replace professional LPG service.
 - The project is complete and no longer developed. The app source in this repository is version 0.7.6.
-- The 3MF enclosure files are not in the repository yet.
 
 ## Documentation
 
 - [Android application](android/README.md)
 - [ESP32 firmware 0.12.1](firmware/README.md)
 - [Wiring](hardware/WIRING.md)
+- [Enclosure — 3MF and FreeCAD](hardware/3d/README.md)
 - [Build guide](https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/)
 - [Vehicle demonstration video](https://www.youtube.com/watch?v=55X_1NelyTw)
 - [Changelog](CHANGELOG.md)

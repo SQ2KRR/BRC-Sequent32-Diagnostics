@@ -1,5 +1,11 @@
 # Historia zmian / Release history
 
+## 2026-12-31 — Modele obudowy / Enclosure files
+
+- Opublikowano korpus i pokrywę jako oryginalne modele 3MF oraz źródła FreeCAD (MIT).
+- Sprawdzono zamknięcie siatek oraz poprawność zapisanych brył BREP. Brak nowej próby druku i pełnego przeliczenia drzewa w FreeCAD 1.1.
+- Nie odnaleziono osobnego zacisku przewodu. Zmiana dokumentacji i modeli; APK, firmware i wydanie 1.0.0 bez zmian.
+
 ## 2026-12-03 — Public documentation and visual layout
 
 - Reorganized the public README, added independent project illustrations and a bilingual summary.
