@@ -3,7 +3,7 @@
 
 # BRC Sequent 32 Diagnostics 1.0.0
 
-**Polski** · [English](README.en.md) · [Русский](README.ru.md)
+**Polski** · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
 **Podgląd instalacji BRC Sequent 32 na telefonie, bez laptopa.**
 
